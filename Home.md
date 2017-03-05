@@ -1,1 +1,1 @@
-Welcome to the 2017-SXSW-Inclusivity-Accessibility-WKSHP wiki!
+Welcome to the Inclusivity Accessibility Workshop wiki!
